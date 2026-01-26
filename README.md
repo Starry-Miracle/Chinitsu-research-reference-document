@@ -35,3 +35,11 @@ Use Python 3 + Excel (O365 build 2025+ for some cell functions)
 - 8tiles_tenpai
 - 11tiles_tenpai
 - 14tiles_tenpai
+
+---
+
+### Alternative method to verify the 13tiles Algo
+(Input: 7tiles, 7tiles_machi, 13tiles, 13tiles_machi)
+- 13tiles_Algo.csv (colon-separated) / 13tiles-algo.ipynb
+
+[Google Sheet for easier read](https://docs.google.com/spreadsheets/d/1AXQvBN4qVLOB-tgFwsM7Ke_HQBZd1_JQesVMOYPM3zg/)
