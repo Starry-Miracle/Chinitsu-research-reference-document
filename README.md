@@ -50,10 +50,12 @@ only consider 一般形. Seven-pairs is not considered
 ---
 
 Notation:
-P: Pair (e.g. 33)
-W: Wait (e.g. 13, 23, 33)
-M: Mentsu (e.g. 234, 333)
-c1, c2, c3, c4: Count 1-4, tiles that used X times in the hand. (e.g. 333455s, 4s=c1, 5s=c2, 3s=c3)
-X-0-X: Hand separated by at least one tile (e.g. 2346789 is 3-0-4; 111236789 is 5-0-4)
-X-00-X: Hand separated by at least two tiles (e.g. 11122255567889 is 7-00-7)
+
+* P: Pair (e.g. 33)
+* W: Wait (e.g. 13, 23, 33)
+* M: Mentsu (e.g. 234, 333)
+* c1, c2, c3, c4: Count 1-4, tiles that used X times in the hand. (e.g. 333455s, 4s=c1, 5s=c2, 3s=c3)
+* X-0-X: Hand separated by at least one tile (e.g. 2346789 is 3-0-4; 111236789 is 5-0-4)
+* X-00-X: Hand separated by at least two tiles (e.g. 11122255567889 is 7-00-7)
+
 
